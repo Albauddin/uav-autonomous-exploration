@@ -76,6 +76,14 @@ df -h /dev/shm
 
 The original timing measurement window and timestamp source were not recorded in the supplied artifacts. The two interval statistics cannot be directly reconciled.
 
+### Integrated Simulation Environment
+
+![Gazebo and QGroundControl](assets/m0/simulation_overview.png)
+
+*Figure 1 — PX4 X500 simulation in Gazebo Harmonic alongside
+QGroundControl, demonstrating successful simulation and
+ground control integration.*
+
 ### Recorded flight
 
 ![X500 relative altitude over time during manual takeoff, flight and landing](../outputs/m0_hover_test/flight_profile.png)
