@@ -1,0 +1,24 @@
+[0.762s] Invoking command in '/workspace/ros2_ws/build/uav_control': PYTHONPATH=/workspace/ros2_ws/build/uav_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/uav_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/ros2_ws/build/uav_control/build --no-deps symlink_data
+[0.957s] running develop
+[1.046s] running egg_info
+[1.046s] creating uav_control.egg-info
+[1.055s] writing uav_control.egg-info/PKG-INFO
+[1.055s] writing dependency_links to uav_control.egg-info/dependency_links.txt
+[1.055s] writing entry points to uav_control.egg-info/entry_points.txt
+[1.055s] writing requirements to uav_control.egg-info/requires.txt
+[1.055s] writing top-level names to uav_control.egg-info/top_level.txt
+[1.055s] writing manifest file 'uav_control.egg-info/SOURCES.txt'
+[1.073s] reading manifest file 'uav_control.egg-info/SOURCES.txt'
+[1.073s] writing manifest file 'uav_control.egg-info/SOURCES.txt'
+[1.083s] running build_ext
+[1.088s] Creating /workspace/ros2_ws/install/uav_control/lib/python3.12/site-packages/uav-control.egg-link (link to .)
+[1.088s] Installing offboard_test script to /workspace/ros2_ws/install/uav_control/lib/uav_control
+[1.089s] 
+[1.089s] Installed /workspace/ros2_ws/build/uav_control
+[1.089s] running symlink_data
+[1.089s] creating /workspace/ros2_ws/install/uav_control/share/ament_index
+[1.089s] creating /workspace/ros2_ws/install/uav_control/share/ament_index/resource_index
+[1.089s] creating /workspace/ros2_ws/install/uav_control/share/ament_index/resource_index/packages
+[1.089s] symbolically linking /workspace/ros2_ws/build/uav_control/resource/uav_control -> /workspace/ros2_ws/install/uav_control/share/ament_index/resource_index/packages
+[1.089s] symbolically linking /workspace/ros2_ws/build/uav_control/package.xml -> /workspace/ros2_ws/install/uav_control/share/uav_control
+[1.108s] Invoked command in '/workspace/ros2_ws/build/uav_control' returned '0': PYTHONPATH=/workspace/ros2_ws/build/uav_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/uav_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/ros2_ws/build/uav_control/build --no-deps symlink_data

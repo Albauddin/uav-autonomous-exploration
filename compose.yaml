@@ -1,0 +1,44 @@
+services:
+  uav:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: uav-exploration:dev
+    container_name: uav_exploration_dev
+
+    working_dir: /workspace
+
+    stdin_open: true
+    tty: true
+
+    ipc: private
+    shm_size: "2gb"
+
+    #same UID&GID -> common file ownership
+    user: "${HOST_UID}:${HOST_GID}"
+
+    gpus: all
+
+    devices:
+      - /dev/dxg:/dev/dxg
+
+    environment:
+      DISPLAY: ${DISPLAY:-:0}
+      QT_X11_NO_MITSHM: "1"
+      NVIDIA_DRIVER_CAPABILITIES: all
+      ROS_DOMAIN_ID: "42"
+      RMW_IMPLEMENTATION: rmw_fastrtps_cpp
+
+      # WSL GPU rendering
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+      MESA_D3D12_DEFAULT_ADAPTER_NAME: NVIDIA
+      GALLIUM_DRIVER: d3d12
+
+    volumes:
+      - .:/workspace
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+      - /mnt/wslg:/mnt/wslg:ro
+      - /usr/lib/wsl:/usr/lib/wsl:ro
+
+    command: sleep infinity

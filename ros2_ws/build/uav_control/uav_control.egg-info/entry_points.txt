@@ -1,0 +1,2 @@
+[console_scripts]
+offboard_test = uav_control.offboard_test:main

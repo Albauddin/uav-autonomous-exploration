@@ -1,0 +1,12 @@
+.git
+.env
+third_party/
+ros2_ws/
+simulation/
+experiments/
+configs/
+tests/
+outputs/
+docs/
+__pycache__/
+*.pyc

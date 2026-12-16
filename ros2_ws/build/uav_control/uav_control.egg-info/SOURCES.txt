@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/uav_control
+uav_control/__init__.py
+uav_control/offboard_test.py
+uav_control.egg-info/PKG-INFO
+uav_control.egg-info/SOURCES.txt
+uav_control.egg-info/dependency_links.txt
+uav_control.egg-info/entry_points.txt
+uav_control.egg-info/requires.txt
+uav_control.egg-info/top_level.txt
+uav_control.egg-info/zip-safe
